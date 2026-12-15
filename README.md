@@ -1,4 +1,3 @@
-
 # Daily Trends Digest Agent
 
 ## Project Overview
